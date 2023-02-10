@@ -1,5 +1,5 @@
 
-                <h1></path></svg></a>Requirements</h1>
+                <h1>Requirements</h1>
 <ul>
 <li>
 <a href="https://nodejs.org" rel="nofollow">Node.js</a> (includes node package manager)</li>
